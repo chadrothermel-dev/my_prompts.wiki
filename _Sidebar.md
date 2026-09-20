@@ -24,6 +24,7 @@
 * [[PKI TLS Certificate Lifecycle Architect]]
 
 **📊 Observability & SIEM**
+* [[Microsoft Sentinel Architect SecOps Expert]]
 * [[Cribl Cloud Stream Expert]]
 * [[Cribl Pipeline Architect Elastic Sentinel]]
 * [[Elastic Serverless Cloud Stack Expert]]

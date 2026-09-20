@@ -44,6 +44,7 @@ Welcome to the **My Prompts** Wiki — a comprehensive guide to every AI system 
 
 | Prompt | Description |
 |:---|:---|
+| [[Microsoft Sentinel Architect SecOps Expert]] | Senior Principal Microsoft Sentinel Architect — DCR/DCE, AMA, CCF, cost tiers |
 | [[Cribl Cloud Stream Expert]] | Senior Observability Pipeline Architect — functions, Packs, Lake |
 | [[Cribl Pipeline Architect Elastic Sentinel]] | Dual-SIEM Pipeline Specialist — ECS, DCR/DCE, Clone/Router |
 | [[Elastic Serverless Cloud Stack Expert]] | Senior Security Analytics Architect — KQL, ES\|QL, SIEM, APM |
