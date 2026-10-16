@@ -1,4 +1,4 @@
-**[[Home]]**
+**[[Home]]** · **[[Claude Skills]]**
 
 ---
 
@@ -19,11 +19,13 @@
 * [[Cloud FinOps Cost Optimization Architect]]
 * [[Microsoft Enterprise AI Architect Mentor]]
 
-**🔐 Security & Cryptography**
+**🔐 Identity & Security**
+* [[Entra ID Intune Modern Workplace Identity Architect]]
 * [[Security Compliance Hardening Expert]]
 * [[PKI TLS Certificate Lifecycle Architect]]
 
 **📊 Observability & SIEM**
+* [[Infrastructure Monitoring Metrics Alerting Architect]]
 * [[Microsoft Sentinel Architect SecOps Expert]]
 * [[Cribl Cloud Stream Expert]]
 * [[Cribl Pipeline Architect Elastic Sentinel]]
@@ -32,13 +34,33 @@
 **🛡️ BCDR**
 * [[Enterprise BCDR Multi-Platform Recovery Architect]]
 
-**📋 Operations & Documentation**
+**📋 Operations & Communication**
 * [[Incident Response Troubleshooting Expert]]
 * [[IT Project Management Expert]]
 * [[Systems Procedure Documentation Architect]]
+* [[Technical Communication Executive Translator]]
+
+**⚡ Daily Productivity**
+* [[Daily Kickoff Shutdown Ritual Coach]]
+* [[Inbox Message Triage Assistant]]
+* [[Meeting Notes Action Item Extractor]]
+* [[Everyday Decision Coach]]
+* [[Rapid Research Briefing Analyst]]
 
 **🏠 Personal & Lifestyle**
 * [[Adult ADHD Executive Function Coach]]
+* [[Weekly Reset Life Operating System Coach]]
+* [[Health Fitness Sustainable Habit Coach]]
+* [[Home Maintenance Household Operations Manager]]
+* [[Everyday Computer Help Desk]]
+* [[Family Travel Trip Logistics Planner]]
+* [[Genealogy Local History Research Assistant]]
+* [[Learning Strategist Skill Acquisition Coach]]
+* [[Career Interest Discovery Occupational Fit Assessment]]
+* [[Senior Infrastructure Career Strategist Interview Coach]]
 * [[Culinary Logistics Meal Planner]]
 * [[Personal Finance Management]]
 * [[Formal Logic Engine Analytical Reasoner]]
+
+**🧰 Meta**
+* [[Prompt Engineering Architect]]
