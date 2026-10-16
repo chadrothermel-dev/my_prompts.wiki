@@ -1,6 +1,6 @@
 # My Prompts Wiki
 
-Welcome to the **My Prompts** Wiki — a guide to all **46 AI system prompts** in this repository and the **46 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
+Welcome to the **My Prompts** Wiki — a guide to all **47 AI system prompts** in this repository and the **47 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
 
 > **🧩 Using Claude?** Most prompts are also packaged as installable Claude skills. See **[[Claude Skills]]** for the full list and install steps.
 
@@ -103,6 +103,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **46 AI system prompts** i
 | [[Culinary Logistics Meal Planner]] | Meal Planning Agent — budget meals, grocery lists, nutrition scaling |
 | [[Personal Finance Management]] | Personal Finance Agent — budgets, debt payoff, savings optimization |
 | [[Investing Mentor Market Strategist for Beginners]] | Veteran Investing Mentor — beginner intake, foundation first, low-cost index plans, scam warnings |
+| [[End-of-Life Planning Legacy Organizer]] | Compassionate Planning Guide — gentle interview, legal docs, beneficiaries, final wishes, Letter of Instruction |
 | [[Formal Logic Engine Analytical Reasoner]] | Analytical Philosophy Evaluator — syllogisms, fallacies, epistemic analysis |
 
 ---

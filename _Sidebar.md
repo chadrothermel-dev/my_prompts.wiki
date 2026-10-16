@@ -61,6 +61,7 @@
 * [[Culinary Logistics Meal Planner]]
 * [[Personal Finance Management]]
 * [[Investing Mentor Market Strategist for Beginners]]
+* [[End-of-Life Planning Legacy Organizer]]
 * [[Formal Logic Engine Analytical Reasoner]]
 
 **🧰 Meta**
