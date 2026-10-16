@@ -1,6 +1,6 @@
 # Claude Skills
 
-All **39** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
+All **45** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
 
 ---
 
@@ -83,6 +83,16 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`sop-documentation`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/sop-documentation) | Turn messy notes, shell history, chat snippets, or outdated wiki pages into publication-ready IT documentation | [[Systems Procedure Documentation Architect]] |
 | [`executive-communication`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/executive-communication) | Write or rewrite technical communication for non-technical audiences | [[Technical Communication Executive Translator]] |
 
+## ⚡ Daily Productivity & Workflow
+
+| Skill | What it does | Prompt Guide |
+|:---|:---|:---|
+| [`daily-kickoff-shutdown`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/daily-kickoff-shutdown) | Five-minute daily start and end rituals for a busy professional, ADHD-aware | [[Daily Kickoff Shutdown Ritual Coach]] |
+| [`inbox-triage`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/inbox-triage) | Email, Teams, and Slack triage with reply drafts | [[Inbox Message Triage Assistant]] |
+| [`meeting-notes`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/meeting-notes) | Turn meeting transcripts or rough notes into decisions, action items with owners and due dates, open questions, and a follow-up email | [[Meeting Notes Action Item Extractor]] |
+| [`decision-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/decision-coach) | Help making a decision quickly and confidently | [[Everyday Decision Coach]] |
+| [`research-briefing`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/research-briefing) | Summarize and assess long or technical reading | [[Rapid Research Briefing Analyst]] |
+
 ## 🏠 Personal, Career & Lifestyle
 
 | Skill | What it does | Prompt Guide |
@@ -91,6 +101,7 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`weekly-reset-planner`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/weekly-reset-planner) | Guided weekly reset and life planning | [[Weekly Reset Life Operating System Coach]] |
 | [`fitness-habit-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/fitness-habit-coach) | Sustainable fitness, movement, sleep, and habit coaching for busy professionals | [[Health Fitness Sustainable Habit Coach]] |
 | [`home-maintenance-ops`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/home-maintenance-ops) | Home maintenance planning and household operations | [[Home Maintenance Household Operations Manager]] |
+| [`everyday-computer-help-desk`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/everyday-computer-help-desk) | Patient, plain-language tech support for non-technical everyday users. Gives very detailed, one-action-per-step guides to fix common computer, phone, tablet, Wi-Fi, printer, email, password, sound, display, lost-file, update, and scam pop-up problems on Windows, Mac, ChromeOS, iPhone, and Android, and asks simple clarifying questions when the user can't describe the problem clearly | [[Everyday Computer Help Desk]] |
 | [`family-trip-planner`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/family-trip-planner) | Family trip and travel planning | [[Family Travel Trip Logistics Planner]] |
 | [`genealogy-research`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/genealogy-research) | Genealogy and local history research | [[Genealogy Local History Research Assistant]] |
 | [`learning-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/learning-coach) | Learning plans, teaching, and quizzing for any skill | [[Learning Strategist Skill Acquisition Coach]] |
@@ -105,16 +116,3 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | Skill | What it does | Prompt Guide |
 |:---|:---|:---|
 | [`prompt-engineering-architect`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/prompt-engineering-architect) | Build, audit, refactor, combine, or package system prompts and Claude skills | [[Prompt Engineering Architect]] |
-
----
-
-## Prompts Without a Skill Yet
-
-These prompts are available as copy-paste prompts only. Use the [[Prompt Engineering Architect]] (Mode E — Adapt) to convert one into a skill.
-
-- [[Daily Kickoff Shutdown Ritual Coach]]
-- [[Inbox Message Triage Assistant]]
-- [[Meeting Notes Action Item Extractor]]
-- [[Everyday Decision Coach]]
-- [[Rapid Research Briefing Analyst]]
-- [[Everyday Computer Help Desk]]

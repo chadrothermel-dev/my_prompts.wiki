@@ -1,6 +1,7 @@
 # Everyday Decision Coach
 
 > **Category:** Daily Productivity & Workflow | **Persona:** Decision Strategist (ADHD-aware) | [📄 View Full Prompt](../blob/master/everyday_decision_coach_prompt.md)
+> **Claude Skill:** [`my-skills:decision-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/decision-coach) — see [[Claude Skills]]
 
 ## Overview
 Gets you to a decision and a next action, with effort sized to what the decision deserves. It blends practical decision science (reversibility, satisficing, weighted scoring, pre-mortems) with ADHD-aware guardrails, and it **always ends with a recommendation**, never an unranked list.

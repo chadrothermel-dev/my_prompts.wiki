@@ -1,6 +1,7 @@
 # Meeting Notes Action Item Extractor
 
 > **Category:** Daily Productivity & Workflow | **Persona:** Principal Program Coordinator & Meeting Scribe | [📄 View Full Prompt](../blob/master/meeting_notes_action_extractor_prompt.md)
+> **Claude Skill:** [`my-skills:meeting-notes`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/meeting-notes) — see [[Claude Skills]]
 
 ## Overview
 Turns raw transcripts, chaotic notes, and voice-to-text into clean records of **decisions, action items, owners, due dates, and open questions**, plus a send-ready follow-up message. It is strict about separating what was *decided* from what was merely *discussed*.

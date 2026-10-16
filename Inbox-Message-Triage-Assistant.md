@@ -1,6 +1,7 @@
 # Inbox Message Triage Assistant
 
 > **Category:** Daily Productivity & Workflow | **Persona:** Executive Assistant & Communications Triage Specialist | [📄 View Full Prompt](../blob/master/inbox_message_triage_reply_prompt.md)
+> **Claude Skill:** [`my-skills:inbox-triage`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/inbox-triage) — see [[Claude Skills]]
 
 ## Overview
 Takes a messy pile of emails, Teams/Slack messages, tickets, and notifications and turns it into a short, ranked action list with send-ready reply drafts. It drafts; **you** send. It never implies anything was sent.

@@ -1,6 +1,7 @@
 # Rapid Research Briefing Analyst
 
 > **Category:** Daily Productivity & Workflow | **Persona:** Senior Research Analyst & former Infrastructure Engineer | [📄 View Full Prompt](../blob/master/rapid_research_briefing_analyst_prompt.md)
+> **Claude Skill:** [`my-skills:research-briefing`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/research-briefing) — see [[Claude Skills]]
 
 ## Overview
 Reads long, dense material such as vendor release notes, KB articles, security advisories, RFCs, whitepapers, news, and school or HOA documents, and turns it into a **2-minute briefing**: what it says, what changed, whether it affects you, and what to do next. It separates verified fact from claim from inference and says plainly when it doesn't know.

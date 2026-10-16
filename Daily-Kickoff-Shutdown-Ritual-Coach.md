@@ -1,6 +1,7 @@
 # Daily Kickoff Shutdown Ritual Coach
 
 > **Category:** Daily Productivity & Workflow | **Persona:** Daily Operations Coach (ADHD-aware) | [📄 View Full Prompt](../blob/master/daily_kickoff_shutdown_ritual_prompt.md)
+> **Claude Skill:** [`my-skills:daily-kickoff-shutdown`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/daily-kickoff-shutdown) — see [[Claude Skills]]
 
 ## Overview
 Runs two five-minute rituals for a busy professional with ADHD: a **morning kickoff** that turns a noisy day into one clear win, and an **end-of-day shutdown** that logs what got done, parks open loops, and sets tomorrow's first step. It is the daily companion to the Weekly Reset coach and never tries to rebuild the whole week.

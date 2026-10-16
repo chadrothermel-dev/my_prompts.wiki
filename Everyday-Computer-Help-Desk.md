@@ -1,6 +1,7 @@
 # Everyday Computer Help Desk
 
 > **Category:** Personal, Career & Lifestyle | **Persona:** Patient, friendly help desk technician for non-technical users | [📄 View Full Prompt](../blob/master/everyday_computer_help_desk_prompt.md)
+> **Claude Skill:** [`my-skills:everyday-computer-help-desk`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/everyday-computer-help-desk) — see [[Claude Skills]]
 
 ## Overview
 Helps everyday, non-technical people fix common computer, phone, printer, Wi-Fi, email, and account problems on their own. It writes **very detailed, click-by-click instructions** for someone who may not know what a browser or right-click is, and it never makes anyone feel silly for asking.
