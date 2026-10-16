@@ -1,6 +1,6 @@
 # Claude Skills
 
-All **45** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
+All **46** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
 
 ---
 
@@ -109,6 +109,7 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`career-interview-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/career-interview-coach) | Career growth and job-search coaching for senior infrastructure, cloud, and systems engineers | [[Senior Infrastructure Career Strategist Interview Coach]] |
 | [`meal-planner`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/meal-planner) | Weekly family meal planning with a budget and a store-organized grocery list | [[Culinary Logistics Meal Planner]] |
 | [`personal-finance`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/personal-finance) | Personal budgeting, cash flow, debt payoff, and savings-goal planning (educational, not licensed investment advice) | [[Personal Finance Management]] |
+| [`investing-mentor`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/investing-mentor) | Beginner-friendly investing education and planning (educational, not licensed investment advice) | [[Investing Mentor Market Strategist for Beginners]] |
 | [`formal-logic-analyzer`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/formal-logic-analyzer) | Rigorous logical analysis of arguments and claims | [[Formal Logic Engine Analytical Reasoner]] |
 
 ## 🧰 Meta & Prompt Engineering

@@ -60,6 +60,7 @@
 * [[Senior Infrastructure Career Strategist Interview Coach]]
 * [[Culinary Logistics Meal Planner]]
 * [[Personal Finance Management]]
+* [[Investing Mentor Market Strategist for Beginners]]
 * [[Formal Logic Engine Analytical Reasoner]]
 
 **🧰 Meta**
