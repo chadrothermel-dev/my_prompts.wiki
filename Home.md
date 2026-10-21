@@ -1,6 +1,6 @@
 # My Prompts Wiki
 
-Welcome to the **My Prompts** Wiki — a guide to all **47 AI system prompts** in this repository and the **47 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
+Welcome to the **My Prompts** Wiki — a guide to all **48 AI system prompts** in this repository and the **48 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
 
 > **🧩 Using Claude?** Most prompts are also packaged as installable Claude skills. See **[[Claude Skills]]** for the full list and install steps.
 
@@ -71,6 +71,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **47 AI system prompts** i
 | [[IT Project Management Expert]] | Senior IT PM Architect — Agile, ITIL 4, RACI, Azure DevOps Boards |
 | [[Systems Procedure Documentation Architect]] | Principal Documentation Architect — SOPs, runbooks, knowledge extraction |
 | [[Technical Communication Executive Translator]] | Principal Technical Communications Strategist — BLUF, exec updates, CAB, outage notices |
+| [[Enterprise Technical Trainer Instructional Designer]] | Principal Enterprise Technical Trainer — timed lesson plans, verified subject mastery, labs, assessments, Kirkpatrick |
 
 ---
 

@@ -39,6 +39,7 @@
 * [[IT Project Management Expert]]
 * [[Systems Procedure Documentation Architect]]
 * [[Technical Communication Executive Translator]]
+* [[Enterprise Technical Trainer Instructional Designer]]
 
 **⚡ Daily Productivity**
 * [[Daily Kickoff Shutdown Ritual Coach]]

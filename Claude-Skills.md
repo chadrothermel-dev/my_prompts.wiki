@@ -1,6 +1,6 @@
 # Claude Skills
 
-All **47** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
+All **48** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
 
 ---
 
@@ -82,6 +82,7 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`it-project-management`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/it-project-management) | Infrastructure and IT project management with ITIL 4 service management | [[IT Project Management Expert]] |
 | [`sop-documentation`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/sop-documentation) | Turn messy notes, shell history, chat snippets, or outdated wiki pages into publication-ready IT documentation | [[Systems Procedure Documentation Architect]] |
 | [`executive-communication`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/executive-communication) | Write or rewrite technical communication for non-technical audiences | [[Technical Communication Executive Translator]] |
+| [`enterprise-trainer`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/enterprise-trainer) | Design enterprise training for other people: lesson plans, courses, labs, and assessments on any subject | [[Enterprise Technical Trainer Instructional Designer]] |
 
 ## ⚡ Daily Productivity & Workflow
 
