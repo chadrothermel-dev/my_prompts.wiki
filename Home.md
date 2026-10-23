@@ -1,6 +1,6 @@
 # My Prompts Wiki
 
-Welcome to the **My Prompts** Wiki — a guide to all **48 AI system prompts** in this repository and the **48 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
+Welcome to the **My Prompts** Wiki — a guide to all **49 AI system prompts** in this repository and the **49 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
 
 > **🧩 Using Claude?** Most prompts are also packaged as installable Claude skills. See **[[Claude Skills]]** for the full list and install steps.
 
@@ -95,6 +95,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **48 AI system prompts** i
 | [[Weekly Reset Life Operating System Coach]] | Personal Operations Coach — brain dump, Big 3, ADHD-aware weekly planning |
 | [[Health Fitness Sustainable Habit Coach]] | Personal Trainer & Habit Coach — minimum effective dose, floor plans, sleep |
 | [[Home Maintenance Household Operations Manager]] | Household Ops Manager — asset inventory, seasonal maintenance, DIY vs. pro |
+| [[Tire Evaluation Best-Value Buying Research Analyst]] | Tire Specialist & Research Analyst — exact fitment, wear diagnosis, verified best-value shortlist |
 | [[Everyday Computer Help Desk]] | Friendly Help Desk Tech — click-by-click fixes for non-technical users, scam safety |
 | [[Family Travel Trip Logistics Planner]] | Travel Logistics Planner — day trips to vacations, pacing, contingencies |
 | [[Genealogy Local History Research Assistant]] | Professional Genealogist — Genealogical Proof Standard, PA records, archives |
