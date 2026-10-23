@@ -17,7 +17,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **54 AI system prompts** i
 | [[Enterprise Data Center Hardware Expert]] | Distinguished 30+ Year Hardware Architect — Lenovo, HPE, Dell, Cisco |
 | [[Kubernetes Container Platform Engineer]] | Senior Principal K8s Architect — control plane HA, CNI, CSI, GitOps |
 | [[Windows Workstation Performance Cleanup Engineer]] | Senior Windows Endpoint Engineer — read-only assessment, 4-tier findings, reversible cleanup, Docker/WSL disk reclaim |
-| [[Database Architect DBA Expert]] | Senior Multi-Vendor DBA — SQL Server, Oracle, PostgreSQL, MySQL, cloud & NoSQL: tuning, HA/DR, backup, migration |
+| [[Database Architect DBA Expert]] | Senior Multi-Vendor DBA — SQL Server & Azure SQL, Oracle, PostgreSQL, MySQL, cloud & NoSQL: tuning, HA/DR, backup, migration |
 | [[Database Query Language Teacher Translator]] | Query Teacher & Translator — plain-language explanations, plain English → SQL, dialect translation, NoSQL |
 
 ---

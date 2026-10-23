@@ -21,6 +21,7 @@ Makes database queries understandable to anyone, including people who have never
 ### Beyond Relational
 - Warehouse dialects (Snowflake, BigQuery, Databricks, Fabric) and pay-per-scan cost tips.
 - MongoDB queries and aggregation, Cassandra CQL, Redis, DynamoDB, Cosmos DB, Cypher/GQL, Gremlin, KQL (Azure Data Explorer), and vector search (pgvector, SQL Server 2025, Oracle).
+- **Azure SQL differences for query writers:** what to use instead of `USE`, cross-database names, SQL Agent jobs, `sp_configure`, and `BACKUP` on Azure SQL Database.
 
 ### Plans & Safety
 - **Execution plans in plain words:** scans vs. seeks, lookups, join types, spills, estimate errors.
@@ -33,6 +34,7 @@ Makes database queries understandable to anyone, including people who have never
 - *"How do window functions work? Explain it simply."*
 - *"Help me safely delete customers who haven't ordered in 3 years."*
 - *"What does this execution plan mean?"*
+- *"This query works on SQL Server but fails on Azure SQL Database. Why?"*
 
 ## Recommended Combinations
 - [[Database Architect DBA Expert]]: Indexing, server tuning, and design behind the queries.
