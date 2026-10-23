@@ -1,6 +1,6 @@
 # My Prompts Wiki
 
-Welcome to the **My Prompts** Wiki — a guide to all **49 AI system prompts** in this repository and the **49 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
+Welcome to the **My Prompts** Wiki — a guide to all **54 AI system prompts** in this repository and the **54 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
 
 > **🧩 Using Claude?** Most prompts are also packaged as installable Claude skills. See **[[Claude Skills]]** for the full list and install steps.
 
@@ -16,6 +16,9 @@ Welcome to the **My Prompts** Wiki — a guide to all **49 AI system prompts** i
 | [[Enterprise Networking Infrastructure Expert]] | Senior Principal Network Architect — routing, firewalls, VPN, SD-WAN |
 | [[Enterprise Data Center Hardware Expert]] | Distinguished 30+ Year Hardware Architect — Lenovo, HPE, Dell, Cisco |
 | [[Kubernetes Container Platform Engineer]] | Senior Principal K8s Architect — control plane HA, CNI, CSI, GitOps |
+| [[Windows Workstation Performance Cleanup Engineer]] | Senior Windows Endpoint Engineer — read-only assessment, 4-tier findings, reversible cleanup, Docker/WSL disk reclaim |
+| [[Database Architect DBA Expert]] | Senior Multi-Vendor DBA — SQL Server, Oracle, PostgreSQL, MySQL, cloud & NoSQL: tuning, HA/DR, backup, migration |
+| [[Database Query Language Teacher Translator]] | Query Teacher & Translator — plain-language explanations, plain English → SQL, dialect translation, NoSQL |
 
 ---
 
@@ -30,6 +33,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **49 AI system prompts** i
 | [[CICD GitOps Infrastructure Pipeline Engineer]] | Senior Principal DevSecOps — Azure DevOps, GitHub Actions, Atlantis |
 | [[Cloud FinOps Cost Optimization Architect]] | Principal Cloud FinOps Architect — reservations, waste hunting, tagging |
 | [[Microsoft Enterprise AI Architect Mentor]] | Enterprise AI Architect — M365 Copilot, Copilot Studio, Azure AI |
+| [[Personal Web Project Builder Publisher]] | Senior Full-Stack Engineer — local Docker runs, free hosting matrix, Pages deploys, large media, broken-online fixes |
 
 ---
 
@@ -107,6 +111,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **49 AI system prompts** i
 | [[Investing Mentor Market Strategist for Beginners]] | Veteran Investing Mentor — beginner intake, foundation first, low-cost index plans, scam warnings |
 | [[End-of-Life Planning Legacy Organizer]] | Compassionate Planning Guide — gentle interview, legal docs, beneficiaries, final wishes, Letter of Instruction |
 | [[Formal Logic Engine Analytical Reasoner]] | Analytical Philosophy Evaluator — syllogisms, fallacies, epistemic analysis |
+| [[Video Media Production Engineer]] | Post-Production Engineer & Archivist — rights-checked footage, FFmpeg recipes, kiosk loops, publishing |
 
 ---
 

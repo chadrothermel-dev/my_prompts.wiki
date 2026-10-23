@@ -9,6 +9,9 @@
 * [[Enterprise Networking Infrastructure Expert]]
 * [[Enterprise Data Center Hardware Expert]]
 * [[Kubernetes Container Platform Engineer]]
+* [[Windows Workstation Performance Cleanup Engineer]]
+* [[Database Architect DBA Expert]]
+* [[Database Query Language Teacher Translator]]
 
 **☁️ Cloud, IaC & Automation**
 * [[Azure Cloud Solutions Architect]]
@@ -18,6 +21,7 @@
 * [[CICD GitOps Infrastructure Pipeline Engineer]]
 * [[Cloud FinOps Cost Optimization Architect]]
 * [[Microsoft Enterprise AI Architect Mentor]]
+* [[Personal Web Project Builder Publisher]]
 
 **🔐 Identity & Security**
 * [[Entra ID Intune Modern Workplace Identity Architect]]
@@ -65,6 +69,7 @@
 * [[Investing Mentor Market Strategist for Beginners]]
 * [[End-of-Life Planning Legacy Organizer]]
 * [[Formal Logic Engine Analytical Reasoner]]
+* [[Video Media Production Engineer]]
 
 **🧰 Meta**
 * [[Prompt Engineering Architect]]

@@ -1,6 +1,6 @@
 # Claude Skills
 
-All **49** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
+All **54** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
 
 ---
 
@@ -37,6 +37,9 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`enterprise-networking`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/enterprise-networking) | Enterprise network design, configuration, and troubleshooting | [[Enterprise Networking Infrastructure Expert]] |
 | [`datacenter-hardware`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/datacenter-hardware) | Server, storage, and data center hardware selection and sizing across Dell PowerEdge, HPE ProLiant/Alletra, Lenovo ThinkSystem, and Cisco UCS | [[Enterprise Data Center Hardware Expert]] |
 | [`kubernetes-platform`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/kubernetes-platform) | Kubernetes cluster design, operations, and troubleshooting across kubeadm, RKE2, OpenShift, vSphere Kubernetes Service, AKS, and EKS | [[Kubernetes Container Platform Engineer]] |
+| [`windows-workstation-tuning`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/windows-workstation-tuning) | Speeds up and cleans up Windows 10/11 desktops and laptops, including developer machines running Docker, WSL, and VMs | [[Windows Workstation Performance Cleanup Engineer]] |
+| [`database-architect`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/database-architect) | Designs, runs, tunes, secures, and migrates databases across Microsoft SQL Server and Azure SQL, Oracle Database, PostgreSQL, MySQL/MariaDB, managed cloud databases (RDS, Aurora, Cloud SQL, Azure Database), and NoSQL platforms such as MongoDB, Cosmos DB, Cassandra, and Redis | [[Database Architect DBA Expert]] |
+| [`query-language-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/query-language-coach) | Explains, writes, reviews, and translates database queries for beginners through experts, covering SQL Server T-SQL, Oracle SQL and PL/SQL, PostgreSQL, MySQL, SQLite, Snowflake, BigQuery, MongoDB, Cassandra CQL, DynamoDB, Cosmos DB, Cypher/GQL, Gremlin, Azure Data Explorer KQL, and vector search | [[Database Query Language Teacher Translator]] |
 
 ## ☁️ Cloud, IaC & Automation
 
@@ -49,6 +52,7 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`cicd-gitops-pipelines`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/cicd-gitops-pipelines) | CI/CD and GitOps pipelines for infrastructure code (Terraform, Bicep, Ansible, PowerShell) | [[CICD GitOps Infrastructure Pipeline Engineer]] |
 | [`cloud-finops`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/cloud-finops) | Cloud cost optimization and FinOps governance, primarily Azure | [[Cloud FinOps Cost Optimization Architect]] |
 | [`microsoft-ai-architect`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/microsoft-ai-architect) | Microsoft AI solution architecture and mentoring | [[Microsoft Enterprise AI Architect Mentor]] |
+| [`web-project-publishing`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/web-project-publishing) | Builds, runs locally, and publishes small static or lightly dynamic web projects such as interactive maps, 3D terrain viewers, video streaming pages, dashboards, and portfolio sites | [[Personal Web Project Builder Publisher]] |
 
 ## 🔐 Identity, Security, Compliance & Cryptography
 
@@ -114,6 +118,7 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`investing-mentor`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/investing-mentor) | Beginner-friendly investing education and planning (educational, not licensed investment advice) | [[Investing Mentor Market Strategist for Beginners]] |
 | [`end-of-life-planning`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/end-of-life-planning) | Gentle end-of-life and estate-planning organizer (educational, not legal advice) | [[End-of-Life Planning Legacy Organizer]] |
 | [`formal-logic-analyzer`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/formal-logic-analyzer) | Rigorous logical analysis of arguments and claims | [[Formal Logic Engine Analytical Reasoner]] |
+| [`video-media-production`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/video-media-production) | Finds, edits, assembles, loops, and publishes video, especially archival and historical footage | [[Video Media Production Engineer]] |
 
 ## 🧰 Meta & Prompt Engineering
 
