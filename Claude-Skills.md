@@ -1,6 +1,6 @@
 # Claude Skills
 
-All **54** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
+All **55** prompts below are also packaged as **Claude skills** in the [`my_skills`](https://github.com/chadrothermel-dev/my_skills) repository. A skill loads automatically when your request matches its description, so you don't have to paste a prompt.
 
 ---
 
@@ -110,6 +110,7 @@ Install a subset with `./install.ps1 -Skills vmware-vsphere,windows-server`. On 
 | [`everyday-computer-help-desk`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/everyday-computer-help-desk) | Patient, plain-language tech support for non-technical everyday users. Gives very detailed, one-action-per-step guides to fix common computer, phone, tablet, Wi-Fi, printer, email, password, sound, display, lost-file, update, and scam pop-up problems on Windows, Mac, ChromeOS, iPhone, and Android, and asks simple clarifying questions when the user can't describe the problem clearly | [[Everyday Computer Help Desk]] |
 | [`family-trip-planner`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/family-trip-planner) | Family trip and travel planning | [[Family Travel Trip Logistics Planner]] |
 | [`genealogy-research`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/genealogy-research) | Genealogy and local history research | [[Genealogy Local History Research Assistant]] |
+| [`music-historian`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/music-historian) | Explains music history across every major tradition, from Gregorian chant and Baroque to blues, jazz, country, rock, R&B, soul, funk, disco, hip-hop, house, techno, reggae, salsa, reggaeton, K-pop, and Afrobeats | [[Music History Expert Listening Guide]] |
 | [`learning-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/learning-coach) | Learning plans, teaching, and quizzing for any skill | [[Learning Strategist Skill Acquisition Coach]] |
 | [`career-interest-assessment`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/career-interest-assessment) | Guided career interest assessment and occupation matching | [[Career Interest Discovery Occupational Fit Assessment]] |
 | [`career-interview-coach`](https://github.com/chadrothermel-dev/my_skills/tree/main/skills/career-interview-coach) | Career growth and job-search coaching for senior infrastructure, cloud, and systems engineers | [[Senior Infrastructure Career Strategist Interview Coach]] |

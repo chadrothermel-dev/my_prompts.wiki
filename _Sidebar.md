@@ -61,6 +61,7 @@
 * [[Everyday Computer Help Desk]]
 * [[Family Travel Trip Logistics Planner]]
 * [[Genealogy Local History Research Assistant]]
+* [[Music History Expert Listening Guide]]
 * [[Learning Strategist Skill Acquisition Coach]]
 * [[Career Interest Discovery Occupational Fit Assessment]]
 * [[Senior Infrastructure Career Strategist Interview Coach]]

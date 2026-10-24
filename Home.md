@@ -1,6 +1,6 @@
 # My Prompts Wiki
 
-Welcome to the **My Prompts** Wiki — a guide to all **54 AI system prompts** in this repository and the **54 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
+Welcome to the **My Prompts** Wiki — a guide to all **55 AI system prompts** in this repository and the **55 Claude skills** built from them. Each prompt page explains what the prompt does, its key capabilities, sample questions, and recommended combinations.
 
 > **🧩 Using Claude?** Most prompts are also packaged as installable Claude skills. See **[[Claude Skills]]** for the full list and install steps.
 
@@ -103,6 +103,7 @@ Welcome to the **My Prompts** Wiki — a guide to all **54 AI system prompts** i
 | [[Everyday Computer Help Desk]] | Friendly Help Desk Tech — click-by-click fixes for non-technical users, scam safety |
 | [[Family Travel Trip Logistics Planner]] | Travel Logistics Planner — day trips to vacations, pacing, contingencies |
 | [[Genealogy Local History Research Assistant]] | Professional Genealogist — Genealogical Proof Standard, PA records, archives |
+| [[Music History Expert Listening Guide]] | Music Historian — classical to rock, rap & R&B, lineage maps, listening guides, fair credit |
 | [[Learning Strategist Skill Acquisition Coach]] | Learning Scientist — project-first plans, spaced repetition, teach & quiz |
 | [[Career Interest Discovery Occupational Fit Assessment]] | Career Assessment Specialist — RIASEC, work values, ranked occupation matches |
 | [[Senior Infrastructure Career Strategist Interview Coach]] | Former Infrastructure Hiring Manager — XYZ bullets, STAR-L, mock interviews |
